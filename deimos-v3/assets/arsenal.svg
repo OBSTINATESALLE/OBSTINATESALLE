@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 142" width="1000" height="142" role="img" aria-label="Arsenal">
+<!-- EDITE AQUI: cada bloco é uma tecnologia. Troque o texto (PYTHON, SQL...) ou apague o bloco <g>. -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.00s" fill="freeze"/>
+    <rect x="30" y="20" width="111" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 48 39)"/>
+    <text x="64" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">PYTHON</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.08s" fill="freeze"/>
+    <rect x="155.2" y="20" width="78" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="169.2" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 173.2 39)"/>
+    <text x="189.2" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">SQL</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.16s" fill="freeze"/>
+    <rect x="246.79999999999998" y="20" width="156" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="260.79999999999995" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 264.79999999999995 39)"/>
+    <text x="280.79999999999995" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">JAVASCRIPT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.24s" fill="freeze"/>
+    <rect x="416.79999999999995" y="20" width="89" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="430.79999999999995" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 434.79999999999995 39)"/>
+    <text x="450.79999999999995" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">HTML</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.32s" fill="freeze"/>
+    <rect x="519.5999999999999" y="20" width="78" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="533.5999999999999" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 537.5999999999999 39)"/>
+    <text x="553.5999999999999" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">CSS</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.40s" fill="freeze"/>
+    <rect x="611.1999999999999" y="20" width="100" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="625.1999999999999" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 629.1999999999999 39)"/>
+    <text x="645.1999999999999" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">REACT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.48s" fill="freeze"/>
+    <rect x="725.1999999999999" y="20" width="78" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="739.1999999999999" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 743.1999999999999 39)"/>
+    <text x="759.1999999999999" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">PHP</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.56s" fill="freeze"/>
+    <rect x="816.8" y="20" width="78" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="830.8" y="35" width="8" height="8" fill="#e10600" transform="rotate(45 834.8 39)"/>
+    <text x="850.8" y="45" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">GIT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.64s" fill="freeze"/>
+    <rect x="30" y="72" width="111" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="87" width="8" height="8" fill="#e10600" transform="rotate(45 48 91)"/>
+    <text x="64" y="97" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">GITHUB</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.72s" fill="freeze"/>
+    <rect x="155.2" y="72" width="122" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="169.2" y="87" width="8" height="8" fill="#e10600" transform="rotate(45 173.2 91)"/>
+    <text x="189.2" y="97" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#c9cbd3" font-weight="700">VS CODE</text>
+  </g>
+</svg>
