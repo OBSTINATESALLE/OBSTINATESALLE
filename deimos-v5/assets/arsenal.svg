@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 432" width="1000" height="432" role="img" aria-label="Arsenal">
+<!-- EDITE AQUI: cada bloco <g> é uma habilidade. Troque o texto ou apague o bloco inteiro das que você ainda não estudou. -->
+  <text x="32" y="26" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" letter-spacing="4" fill="#e10600" font-weight="700">// FERRAMENTAS</text>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.00s" fill="freeze"/>
+    <rect x="30" y="42" width="146" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 48 61)"/>
+    <text x="64" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">KALI LINUX</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.07s" fill="freeze"/>
+    <rect x="188.0" y="42" width="88" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="202.0" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 206.0 61)"/>
+    <text x="222.0" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">NMAP</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.14s" fill="freeze"/>
+    <rect x="288.4" y="42" width="108" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="302.4" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 306.4 61)"/>
+    <text x="322.4" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">SHODAN</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.21s" fill="freeze"/>
+    <rect x="408.0" y="42" width="108" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="422.0" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 426.0 61)"/>
+    <text x="442.0" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">CENSYS</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.28s" fill="freeze"/>
+    <rect x="527.6" y="42" width="136" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="541.6" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 545.6 61)"/>
+    <text x="561.6" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">WIRESHARK</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.35s" fill="freeze"/>
+    <rect x="676.0" y="42" width="146" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="690.0" y="57" width="8" height="8" fill="#e10600" transform="rotate(45 694.0 61)"/>
+    <text x="710.0" y="67" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">METASPLOIT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.42s" fill="freeze"/>
+    <rect x="30" y="92" width="146" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="107" width="8" height="8" fill="#e10600" transform="rotate(45 48 111)"/>
+    <text x="64" y="117" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">BURP SUITE</text>
+  </g>
+  <text x="32" y="164" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" letter-spacing="4" fill="#e10600" font-weight="700">// CONHECIMENTOS</text>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.49s" fill="freeze"/>
+    <rect x="30" y="180" width="194" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="195" width="8" height="8" fill="#e10600" transform="rotate(45 48 199)"/>
+    <text x="64" y="205" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">OSINT E SOCMINT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.56s" fill="freeze"/>
+    <rect x="236.0" y="180" width="338" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="250.0" y="195" width="8" height="8" fill="#e10600" transform="rotate(45 254.0 199)"/>
+    <text x="270.0" y="205" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">ENUMERAÇÃO DE SERVIÇOS E REDES</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.63s" fill="freeze"/>
+    <rect x="586.0" y="180" width="309" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="600.0" y="195" width="8" height="8" fill="#e10600" transform="rotate(45 604.0 199)"/>
+    <text x="620.0" y="205" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">ANÁLISE DE VULNERABILIDADES</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.70s" fill="freeze"/>
+    <rect x="30" y="230" width="261" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="245" width="8" height="8" fill="#e10600" transform="rotate(45 48 249)"/>
+    <text x="64" y="255" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">FUNDAMENTOS DE PENTEST</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.77s" fill="freeze"/>
+    <rect x="303.2" y="230" width="232" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="317.2" y="245" width="8" height="8" fill="#e10600" transform="rotate(45 321.2 249)"/>
+    <text x="337.2" y="255" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">FUNDAMENTOS DE SNMP</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.84s" fill="freeze"/>
+    <rect x="547.6" y="230" width="319" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="561.6" y="245" width="8" height="8" fill="#e10600" transform="rotate(45 565.6 249)"/>
+    <text x="581.6" y="255" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">SEGURANÇA EM AMBIENTES CLOUD</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.91s" fill="freeze"/>
+    <rect x="30" y="280" width="415" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="295" width="8" height="8" fill="#e10600" transform="rotate(45 48 299)"/>
+    <text x="64" y="305" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">PERMISSÕES, USUÁRIOS E GRUPOS NO LINUX</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.98s" fill="freeze"/>
+    <rect x="456.8" y="280" width="165" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="470.8" y="295" width="8" height="8" fill="#e10600" transform="rotate(45 474.8 299)"/>
+    <text x="490.8" y="305" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">REDES TCP/IP</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.05s" fill="freeze"/>
+    <rect x="634.0" y="280" width="165" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="648.0" y="295" width="8" height="8" fill="#e10600" transform="rotate(45 652.0 299)"/>
+    <text x="668.0" y="305" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">OWASP TOP 10</text>
+  </g>
+  <text x="32" y="352" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" letter-spacing="4" fill="#e10600" font-weight="700">// DESENVOLVIMENTO</text>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.12s" fill="freeze"/>
+    <rect x="30" y="368" width="108" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="44" y="383" width="8" height="8" fill="#e10600" transform="rotate(45 48 387)"/>
+    <text x="64" y="393" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">PYTHON</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.19s" fill="freeze"/>
+    <rect x="149.6" y="368" width="88" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="163.6" y="383" width="8" height="8" fill="#e10600" transform="rotate(45 167.6 387)"/>
+    <text x="183.6" y="393" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">BASH</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.26s" fill="freeze"/>
+    <rect x="250.0" y="368" width="79" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="264.0" y="383" width="8" height="8" fill="#e10600" transform="rotate(45 268.0 387)"/>
+    <text x="284.0" y="393" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">SQL</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.33s" fill="freeze"/>
+    <rect x="340.8" y="368" width="79" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="354.8" y="383" width="8" height="8" fill="#e10600" transform="rotate(45 358.8 387)"/>
+    <text x="374.8" y="393" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">GIT</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".45s" begin="1.40s" fill="freeze"/>
+    <rect x="431.6" y="368" width="108" height="38" rx="7" fill="#101017" stroke="#5a0000"/>
+    <rect x="445.6" y="383" width="8" height="8" fill="#e10600" transform="rotate(45 449.6 387)"/>
+    <text x="465.6" y="393" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" letter-spacing="1.2" fill="#c9cbd3" font-weight="700">GITHUB</text>
+  </g>
+</svg>
